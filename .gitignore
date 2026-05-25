@@ -1,0 +1,10 @@
+# Internal planning notes
+PROJECT_STATUS.md
+NEW_HP_PRECHECK_TEMPLATE.md
+
+# Local verification artifacts
+screenshots/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
